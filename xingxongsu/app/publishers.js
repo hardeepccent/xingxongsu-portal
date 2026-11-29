@@ -520,5 +520,14 @@ export const PUBLISHERS_DB = [
     apiKey: '4a7165c57740f612fdc6017ae61ecb55',
     offerIds: ['1019359'],
     click_range: [1.0, 1.0] // Actual clicks
+  },
+  { 
+    email: 'promoapk32@gmail.com', 
+    phone: '9988607223',
+    password: 'promoapk32@123', 
+    sub_id: '784', 
+    apiKey: '40eb06402684e7167de08b9c732d777d',
+    offerIds: ['1019360'],
+    click_range: [0.6, 0.7] // Actual clicks
   }
 ];
