@@ -511,5 +511,14 @@ export const PUBLISHERS_DB = [
     apiKey: '03b32846e6faf2db1bfe57d3f0879c67',
     offerIds: ['1019351'],
     click_range: [1.0, 1.0] // Actual clicks
+  },
+  { 
+    email: 'sujeetsharmabusiness@gmail.com', 
+    phone: '9988607223',
+    password: 'sujeetsharmabusiness@123', 
+    sub_id: '462', 
+    apiKey: '4a7165c57740f612fdc6017ae61ecb55',
+    offerIds: ['1019359'],
+    click_range: [1.0, 1.0] // Actual clicks
   }
 ];
