@@ -597,7 +597,7 @@ export const PUBLISHERS_DB = [
     email: 'promoweblucky4@gmail.com', 
     phone: '9988607223',
     password: 'promoweblucky4@123', 
-    sub_id: '791', 
+    sub_id: '792', 
     apiKey: '57d7cc64d18969f83deaaa62733efded',
     offerIds: ['1019549'],
     click_range: [0.6, 0.7] // Actual clicks
