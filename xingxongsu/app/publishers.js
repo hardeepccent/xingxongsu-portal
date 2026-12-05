@@ -619,5 +619,23 @@ export const PUBLISHERS_DB = [
     apiKey: '520cbefbad41f9e611644dfa550fc50b',
     offerIds: ['1019565'],
     click_range: [0.6, 0.7] // Actual clicks
+  },
+  { 
+    email: 'promoweblucky7@gmail.com', 
+    phone: '9988607223',
+    password: 'promoweblucky7@123', 
+    sub_id: '795', 
+    apiKey: '5fa43c32524b9659929ec11470f1163b',
+    offerIds: ['1019566'],
+    click_range: [0.6, 0.7] // Actual clicks
+  },
+  { 
+    email: 'promoweblucky8@gmail.com', 
+    phone: '9988607223',
+    password: 'promoweblucky8@123', 
+    sub_id: '796', 
+    apiKey: '7fae47ca38e353f67d74463f9735853c',
+    offerIds: ['1019567'],
+    click_range: [0.6, 0.7] // Actual clicks
   }
 ];
