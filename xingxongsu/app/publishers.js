@@ -679,8 +679,8 @@ export const PUBLISHERS_DB = [
     phone: '9988607223',
     password: 'promoweb5@123', 
     sub_id: '801', 
-    apiKey: '21f4472de65b2288e2adccc876bb23bd',
-    offerIds: ['1019583'],
+    apiKey: '4eb38135efb89580fa7e267c0314dc00',
+    offerIds: ['1019584'],
     click_range: [0.6, 0.7] // Actual clicks
   }
 ];
