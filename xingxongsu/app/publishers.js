@@ -724,7 +724,7 @@ export const PUBLISHERS_DB = [
     phone: '9988607223',
     password: 'promoapk37@123', 
     sub_id: '806', 
-    apiKey: '6f1c9d031f6de835566334736a55af3a',
+    apiKey: 'ebcce811045f5812b8055b00abb6382c',
     offerIds: ['1019688'],
     click_range: [0.6, 0.7] // Actual clicks
   }
