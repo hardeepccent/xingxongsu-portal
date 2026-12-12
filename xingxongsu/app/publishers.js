@@ -727,5 +727,41 @@ export const PUBLISHERS_DB = [
     apiKey: 'ebcce811045f5812b8055b00abb6382c',
     offerIds: ['1019688'],
     click_range: [0.6, 0.7] // Actual clicks
+  },
+  { 
+    email: 'promoapk38@gmail.com', 
+    phone: '9988607223',
+    password: 'promoapk38@123', 
+    sub_id: '807', 
+    apiKey: '97c93ef39d08b972c79d011a37b028af',
+    offerIds: ['1019689'],
+    click_range: [0.6, 0.7] // Actual clicks
+  },
+  { 
+    email: 'promoapk39@gmail.com', 
+    phone: '9988607223',
+    password: 'promoapk39@123', 
+    sub_id: '808', 
+    apiKey: 'c045531d1ee9981c936211718dce4b82'
+    offerIds: ['1019690'],
+    click_range: [0.6, 0.7] // Actual clicks
+  },
+  { 
+    email: 'promoapk40@gmail.com', 
+    phone: '9988607223',
+    password: 'promoapk40@123', 
+    sub_id: '809', 
+    apiKey: 'be1bcb1f99b88244dfc09319ce5ae791'
+    offerIds: ['1019691'],
+    click_range: [0.6, 0.7] // Actual clicks
+  },
+  { 
+    email: 'promoapk41@gmail.com', 
+    phone: '9988607223',
+    password: 'promoapk41@123', 
+    sub_id: '810', 
+    apiKey: '3adeae1286c4a59b60bb49f9f8ad7cf4'
+    offerIds: ['1019692'],
+    click_range: [0.6, 0.7] // Actual clicks
   }
 ];
