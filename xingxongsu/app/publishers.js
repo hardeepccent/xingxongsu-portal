@@ -742,7 +742,7 @@ export const PUBLISHERS_DB = [
     phone: '9988607223',
     password: 'promoapk39@123', 
     sub_id: '808', 
-    apiKey: 'c045531d1ee9981c936211718dce4b82'
+    apiKey: 'c045531d1ee9981c936211718dce4b82',
     offerIds: ['1019690'],
     click_range: [0.6, 0.7] // Actual clicks
   },
@@ -751,7 +751,7 @@ export const PUBLISHERS_DB = [
     phone: '9988607223',
     password: 'promoapk40@123', 
     sub_id: '809', 
-    apiKey: 'be1bcb1f99b88244dfc09319ce5ae791'
+    apiKey: 'be1bcb1f99b88244dfc09319ce5ae791',
     offerIds: ['1019691'],
     click_range: [0.6, 0.7] // Actual clicks
   },
@@ -760,7 +760,7 @@ export const PUBLISHERS_DB = [
     phone: '9988607223',
     password: 'promoapk41@123', 
     sub_id: '810', 
-    apiKey: '3adeae1286c4a59b60bb49f9f8ad7cf4'
+    apiKey: '3adeae1286c4a59b60bb49f9f8ad7cf4',
     offerIds: ['1019692'],
     click_range: [0.6, 0.7] // Actual clicks
   },
@@ -769,7 +769,7 @@ export const PUBLISHERS_DB = [
     phone: '9988607223',
     password: 'promoapk42@123', 
     sub_id: '811', 
-    apiKey: 'b05bf216eba7c16dd3e98361bbdf208e'
+    apiKey: 'b05bf216eba7c16dd3e98361bbdf208e',
     offerIds: ['1019693'],
     click_range: [0.6, 0.7] // Actual clicks
   },
@@ -778,7 +778,7 @@ export const PUBLISHERS_DB = [
     phone: '9988607223',
     password: 'promoapk43@123', 
     sub_id: '812', 
-    apiKey: '12257b5d2a907ae7db65ea08e0fa2429'
+    apiKey: '12257b5d2a907ae7db65ea08e0fa2429',
     offerIds: ['1019694'],
     click_range: [0.6, 0.7] // Actual clicks
   },
@@ -787,7 +787,7 @@ export const PUBLISHERS_DB = [
     phone: '9988607223',
     password: 'promoapk44@123', 
     sub_id: '813', 
-    apiKey: '30344847af7d12717a1786dc397b091d'
+    apiKey: '30344847af7d12717a1786dc397b091d',
     offerIds: ['1019695'],
     click_range: [0.6, 0.7] // Actual clicks
   },
@@ -796,7 +796,7 @@ export const PUBLISHERS_DB = [
     phone: '9988607223',
     password: 'promoapk45@123', 
     sub_id: '814', 
-    apiKey: 'bd0d1a3775ff3936e966279ef19d0c93'
+    apiKey: 'bd0d1a3775ff3936e966279ef19d0c93',
     offerIds: ['1019696'],
     click_range: [0.6, 0.7] // Actual clicks
   },
@@ -805,7 +805,7 @@ export const PUBLISHERS_DB = [
     phone: '9988607223',
     password: 'promoapk46@123', 
     sub_id: '815', 
-    apiKey: 'c907d51d8791e3cda4c1a61ff7d2d908'
+    apiKey: 'c907d51d8791e3cda4c1a61ff7d2d908',
     offerIds: ['1019697'],
     click_range: [0.6, 0.7] // Actual clicks
   }
