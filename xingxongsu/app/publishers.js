@@ -808,5 +808,14 @@ export const PUBLISHERS_DB = [
     apiKey: 'c907d51d8791e3cda4c1a61ff7d2d908',
     offerIds: ['1019697'],
     click_range: [0.6, 0.7] // Actual clicks
+  },
+  { 
+    email: 'promoapk47@gmail.com', 
+    phone: '9988607223',
+    password: 'promoapk47@123', 
+    sub_id: '815', 
+    apiKey: 'cfa3d25b28e2dfa3f284ee5204e7f6f3',
+    offerIds: ['1019704'],
+    click_range: [0.6, 0.7] // Actual clicks
   }
 ];
