@@ -813,7 +813,7 @@ export const PUBLISHERS_DB = [
     email: 'promoapk47@gmail.com', 
     phone: '9988607223',
     password: 'promoapk47@123', 
-    sub_id: '815', 
+    sub_id: '817', 
     apiKey: 'cfa3d25b28e2dfa3f284ee5204e7f6f3',
     offerIds: ['1019704'],
     click_range: [0.6, 0.7] // Actual clicks
