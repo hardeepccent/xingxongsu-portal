@@ -988,6 +988,42 @@ export const PUBLISHERS_DB = [
     apiKey: 'f30786dab19745719e0b63638bb5ba97',
     offerIds: ['1019840'],
     click_range: [0.6, 0.7] // Actual clicks
+  },
+  { 
+    email: 'promoluckywheelweb1@gmail.com', 
+    phone: '9988607223',
+    password: 'promoluckywheelweb1@123', 
+    sub_id: '841', 
+    apiKey: '8cb7afd64149f5aaa619f06a042f6731',
+    offerIds: ['1019858'],
+    click_range: [0.6, 0.7] // Actual clicks
+  },
+  { 
+    email: 'promoluckywheelweb2@gmail.com', 
+    phone: '9988607223',
+    password: 'promoluckywheelweb2@123', 
+    sub_id: '842', 
+    apiKey: 'e1380e92a6503c7092ff38adc4a2b2c4',
+    offerIds: ['1019859'],
+    click_range: [0.6, 0.7] // Actual clicks
+  },
+  { 
+    email: 'promoluckywheelweb3@gmail.com', 
+    phone: '9988607223',
+    password: 'promoluckywheelweb3@123', 
+    sub_id: '843', 
+    apiKey: '4e61964a268bbbf2e16fa4f84120527c',
+    offerIds: ['1019860'],
+    click_range: [0.6, 0.7] // Actual clicks
+  },
+  { 
+    email: 'promoluckywheelweb4@gmail.com', 
+    phone: '9988607223',
+    password: 'promoluckywheelweb4@123', 
+    sub_id: '844', 
+    apiKey: '7ea0e338795a5deb28ac23622914cbc3',
+    offerIds: ['1019861'],
+    click_range: [0.6, 0.7] // Actual clicks
   }
   
 ];
