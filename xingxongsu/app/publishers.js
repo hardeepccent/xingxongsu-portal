@@ -1024,6 +1024,51 @@ export const PUBLISHERS_DB = [
     apiKey: '7ea0e338795a5deb28ac23622914cbc3',
     offerIds: ['1019861'],
     click_range: [0.6, 0.7] // Actual clicks
+  },
+  { 
+    email: 'promolucky3@gmail.com', 
+    phone: '9988607223',
+    password: 'promolucky3@123',
+    sub_id: '845', 
+    apiKey: '5d9b9cff219956c557f461b6c6ce2e9b',
+    offerIds: ['1019896'],
+    click_range: [0.6, 0.7] // Actual clicks
+  },
+  { 
+    email: 'promolucky4@gmail.com', 
+    phone: '9988607223',
+    password: 'promolucky4@123',
+    sub_id: '846', 
+    apiKey: '9cfae4821e6dc378a96c20eaae8eb879',
+    offerIds: ['1019897'],
+    click_range: [0.6, 0.7] // Actual clicks
+  },
+  { 
+    email: 'promolucky5@gmail.com', 
+    phone: '9988607223',
+    password: 'promolucky5@123',
+    sub_id: '847', 
+    apiKey: 'bdfcc2580c3e0100f1d2fc92a82e2759',
+    offerIds: ['1019898'],
+    click_range: [0.6, 0.7] // Actual clicks
+  },
+  { 
+    email: 'promolucky6@gmail.com', 
+    phone: '9988607223',
+    password: 'promolucky6@123',
+    sub_id: '848', 
+    apiKey: '88e8533b350819a373d1f31746b94af7',
+    offerIds: ['1019899'],
+    click_range: [0.6, 0.7] // Actual clicks
+  },
+  { 
+    email: 'promolucky7@gmail.com', 
+    phone: '9988607223',
+    password: 'promolucky7@123',
+    sub_id: '849', 
+    apiKey: '6994d4d30f483cef4084f0547bf1ba4f',
+    offerIds: ['1019900'],
+    click_range: [0.6, 0.7] // Actual clicks
   }
   
 ];
