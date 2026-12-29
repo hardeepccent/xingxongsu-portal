@@ -1069,6 +1069,33 @@ export const PUBLISHERS_DB = [
     apiKey: '6994d4d30f483cef4084f0547bf1ba4f',
     offerIds: ['1019900'],
     click_range: [0.6, 0.7] // Actual clicks
+  },
+  { 
+    email: 'promoluck1@gmail.com', 
+    phone: '9988607223',
+    password: 'promoluck1@123',
+    sub_id: '851', 
+    apiKey: '756ff208e8f0f6938e9b2ec3695f4731',
+    offerIds: ['1019910'],
+    click_range: [0.6, 0.7] // Actual clicks
+  },
+  { 
+    email: 'promoluck2@gmail.com', 
+    phone: '9988607223',
+    password: 'promoluck2@123',
+    sub_id: '852', 
+    apiKey: '9d176721610ff04582bf152e813be536',
+    offerIds: ['1019911'],
+    click_range: [0.6, 0.7] // Actual clicks
+  },
+  { 
+    email: 'promoluck3@gmail.com', 
+    phone: '9988607223',
+    password: 'promoluck3@123',
+    sub_id: '853', 
+    apiKey: '9d176721610ff04582bf152e813be536',
+    offerIds: ['1019912'],
+    click_range: [0.6, 0.7] // Actual clicks
   }
   
 ];
