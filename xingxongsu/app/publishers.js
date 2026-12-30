@@ -1114,6 +1114,33 @@ export const PUBLISHERS_DB = [
     apiKey: '33689f3d917dcc9e92fe95ec03808fef',
     offerIds: ['1019927'],
     click_range: [0.6, 0.7] // Actual clicks
+  },
+  { 
+    email: 'luckywhell2@gmail.com', 
+    phone: '9988607223',
+    password: 'luckywhell2@123',
+    sub_id: '857', 
+    apiKey: '2dd2aa9485703b857b86f0d983cfe373',
+    offerIds: ['1019928'],
+    click_range: [0.6, 0.7] // Actual clicks
+  },
+  { 
+    email: 'luckywhell3@gmail.com', 
+    phone: '9988607223',
+    password: 'luckywhell3@123',
+    sub_id: '858', 
+    apiKey: 'b102b0f7283e1e9a11c74f9806bae423',
+    offerIds: ['1019929'],
+    click_range: [0.6, 0.7] // Actual clicks
+  },
+  { 
+    email: 'luckywhell4@gmail.com', 
+    phone: '9988607223',
+    password: 'luckywhell4@123',
+    sub_id: '859', 
+    apiKey: 'a2be083552a4b2e9f8072ad1de54de97',
+    offerIds: ['1019930'],
+    click_range: [0.6, 0.7] // Actual clicks
   }
   
 ];
