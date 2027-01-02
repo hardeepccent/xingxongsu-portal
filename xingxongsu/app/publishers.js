@@ -1141,6 +1141,15 @@ export const PUBLISHERS_DB = [
     apiKey: 'a2be083552a4b2e9f8072ad1de54de97',
     offerIds: ['1019930'],
     click_range: [0.6, 0.7] // Actual clicks
+  },
+  { 
+    email: 'luckywhell5@gmail.com', 
+    phone: '9988607223',
+    password: 'luckywhell5@123',
+    sub_id: '860', 
+    apiKey: '14e97cf7220a988e2dd2aa84e202f1d5',
+    offerIds: ['1019935'],
+    click_range: [0.6, 0.7] // Actual clicks
   }
   
 ];
